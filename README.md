@@ -171,9 +171,6 @@ Make sure clsDblLinkedList.h and clsMyQueue.h are in the same directory as main.
 - Provide statistics (number of operations, size history, etc.).
 
 ---------------------------------------------------------------
-🧑‍💻 Author
----------------------------------------------------------------
-Created by: [https://github.com/Faresincode]
 Language: C++
 License: MIT
 
@@ -182,8 +179,6 @@ License: MIT
 ---------------------------------------------------------------
 MIT License
 
-Copyright (c) [Year] [Your Name]
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -191,7 +186,6 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is furnished
 to do so, subject to the following conditions:
 
-[... full MIT license text ...]
 
 ---------------------------------------------------------------
 🌟 Support
