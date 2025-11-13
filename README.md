@@ -173,7 +173,7 @@ Make sure clsDblLinkedList.h and clsMyQueue.h are in the same directory as main.
 ---------------------------------------------------------------
 🧑‍💻 Author
 ---------------------------------------------------------------
-Created by: [Your Name or GitHub Username]
+Created by: [https://github.com/Faresincode]
 Language: C++
 License: MIT
 
